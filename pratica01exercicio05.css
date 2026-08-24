@@ -1,0 +1,28 @@
+h1 {
+    color:rgb(255, 25, 0);
+    font-size: 2rem;
+      text-align-last: center;
+      background-color: rgba(247, 22, 10, 0.205);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif';
+}
+
+h2{
+color:rgb(230, 0, 255);
+    font-size: 1rem;
+      background-color: rgba(247, 10, 235, 0.255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif';
+}
+
+h3{
+   color:rgb(136, 0, 255);
+    font-size: 1rem;
+      background-color: rgba(125, 10, 247, 0.255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif'; 
+}
+
+h4{
+  color:rgb(34, 0, 255);
+    font-size: 1rem;
+      background-color: rgba(30, 10, 247, 0.255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif'; 
+}
